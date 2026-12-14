@@ -1,0 +1,44 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Local customer and biometric data
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.enc
+*.embedding
+*.embeddings
+*.npy
+
+# Model checkpoints
+models/checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+tmp/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
